@@ -1,0 +1,19 @@
+{
+  "name": "Sổ Tay Ôn Tập 1–12",
+  "short_name": "Sổ Tay",
+  "description": "Sổ tay ôn tập 1–12 chạy lõi Rust/WebAssembly, dùng offline trên GitHub Pages.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1120",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
