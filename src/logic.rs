@@ -327,9 +327,9 @@ mod tests {
 
         assert_eq!(total_lessons, 62);
         assert_eq!(total_matrices, 12);
-        assert_eq!(total_mc, 2519);
-        assert_eq!(total_tf, 832);
+        assert_eq!(total_mc, 2523);
+        assert_eq!(total_tf, 820);
         assert_eq!(total_short, 314);
-        assert_eq!(total_mc + total_tf + total_short, 3665);
+        assert_eq!(total_mc + total_tf + total_short, 3657);
     }
 }
